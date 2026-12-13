@@ -10,6 +10,12 @@ qsim-cluster sweep --to 44 --gpu h200          # find where the cost cliff is
 qsim-cluster max --gpu b200 --gpus 72          # largest state that fits
 ```
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/qsim-cluster.git"
+```
+
 ## Model
 
 Roofline model: a gate on a local qubit streams the local slice through HBM (bandwidth bound); a gate on a global qubit swaps half the slice with a partner over NVLink or the network (interconnect bound). Gate fusion, the share of global gates, interconnect speeds and achieved efficiency are inputs. GPU memory and bandwidth come from vendor datasheets.
